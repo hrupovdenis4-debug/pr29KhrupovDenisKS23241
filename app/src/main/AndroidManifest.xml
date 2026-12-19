@@ -10,7 +10,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Pr29_Levenec">
+        android:theme="@style/Theme.pr29KhrupovDenisKS23241">
         <activity
             android:name=".MainActivity"
             android:exported="true">
