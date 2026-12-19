@@ -1,4 +1,4 @@
-package com.example.pr29_levenec;
+package com.example.pr29KhrupovDenisKS23241;
 
 import org.junit.Test;
 
